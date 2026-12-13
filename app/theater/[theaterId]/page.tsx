@@ -1,3 +1,4 @@
+//各々映画館ページ
 import { collection, getDocs, query, where } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { theaters } from "@/data/theaters";
@@ -14,7 +15,7 @@ export type Review = {
     movieTitle: string;
 };
 
-export default async function TheaterPage({ params }: { params: Promise<{ theaterId: string }>}) {
+export default async function TheaterPage({ params }: { params: Promise<{ theaterId: string }> }) {
     const { theaterId } = await params;
 
     const q = query(
@@ -25,7 +26,7 @@ export default async function TheaterPage({ params }: { params: Promise<{ theate
     const reviews: Review[] = querySnapshot.docs.map((doc) => ({
         id: doc.id,
         ...doc.data(),
-    }))as Review[];
+    })) as Review[];
 
     const theater = theaters.find((theater) =>
         theater.id === theaterId

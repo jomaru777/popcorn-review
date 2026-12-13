@@ -1,3 +1,4 @@
+//遷移ごとに切り替わる
 import type { Metadata } from "next";
 import "@/app/globals.css";
 import Header from "@/components/Header";

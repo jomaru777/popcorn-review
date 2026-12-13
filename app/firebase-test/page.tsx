@@ -1,3 +1,4 @@
+//登録画面のテスト
 "use client";
 
 import { collection, addDoc } from "firebase/firestore";
