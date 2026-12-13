@@ -39,8 +39,11 @@ export default function AddPage() {
 
   return (
     <main>
-      <h1 className="mt-6 text-2xl font-bold text-center">Poppin<span className="inline-block">ポップコーンレビューアプリ</span></h1>
-      <p className="text-center mb-2">ポップコーンのレビュー登録ページです。</p>
+      <div className="pageTtlWrap">
+        <h1 className="pageTtl">Poppin<span>ポップコーンレビューアプリ</span></h1>
+        <p className="pageDescription">ポップコーンのレビュー登録ページです。</p>
+      </div>
+
       <div>
         <div className={styles.list}>
           <label htmlFor="theaters">映画館</label>

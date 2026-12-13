@@ -1,13 +1,13 @@
 //遷移ごとに切り替わる
 import type { Metadata } from "next";
-import "@/app/globals.css";
+
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 
 export const metadata: Metadata = {
-  title: "Poppin ポップコーンレビューアプリ",
-  description: "広島の映画館のポップコーンレビューアプリです。",
+  title: "ポッピン[Poppin] - ポップコーンレビューアプリ",
+  description: "広島県内の映画館のポップコーンレビューアプリ",
 };
 
 export default function RootLayout({

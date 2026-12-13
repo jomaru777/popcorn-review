@@ -27,7 +27,10 @@ export default function AuthPage() {
   };
   return (
     <div>
-      <h1>ログイン</h1>
+      <div className="pageTtlWrap">
+        <h1 className="pageTtl">Poppin<span>ポップコーンレビューアプリ</span></h1>
+        <p className="pageDescription">ポップコーンのレビューをマップから探せるページです。</p>
+      </div>
 
       <button onClick={handleLogin}>
         Googleでログイン
